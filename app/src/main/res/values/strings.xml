@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sign_Up</string>
+    <string name="name">Enter Username</string>
+    <string name="password">Enter Password</string>
+    <string name="signUp">Sign Up</string>
+    <string name="logIn">Log In</string>
+    <string name="welcome">Welcome!</string>
+    <string name="goToSignUp">Go to Sign Up</string>
+
+</resources>
